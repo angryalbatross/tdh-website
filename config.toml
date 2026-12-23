@@ -3,6 +3,10 @@ languageCode = "en-us"
 title = "Container Gardens & Planter Services in Tyler, TX | Third Day Horticulture"
 theme = "minimal"
 enableRobotsTXT = true
+# Unused blog taxonomies only produced thin /categories/ and /tags/ pages.
+disableKinds = ["taxonomy", "term"]
+
+[taxonomies]
 
 [params]
     author = "Third Day Horticulture"
@@ -11,6 +15,7 @@ enableRobotsTXT = true
     city = "Tyler"
     region = "Texas"
     regionCode = "TX"
+    email = "sales@tdhort.com"
     serviceArea = "Tyler, Longview, Lindale, Whitehouse, Bullard, Flint, and greater East Texas"
     ogImage = "img/portfolio/GLWP8758.JPG"
     font = "Inter"

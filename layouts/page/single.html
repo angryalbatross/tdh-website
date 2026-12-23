@@ -3,7 +3,7 @@
 <main id="content">
   <section class="tdh-section">
     <div class="tdh-container tdh-narrow">
-      <h1>{{ .Title }}</h1>
+      <h1>{{ .Title | htmlUnescape }}</h1>
       {{ .Content }}
     </div>
   </section>

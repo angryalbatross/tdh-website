@@ -5,6 +5,7 @@
 {{- $serviceCom    := "img/portfolio/IMG_7979.jpeg" -}}
 {{- $serviceRes    := "img/portfolio/EABS8299.JPG" -}}
 {{- $serviceSeason := "img/portfolio/IMG_0062.JPG" -}}
+{{- $serviceDesign := "img/portfolio/IMG_7687.JPG" -}}
 {{- $aboutImg      := "img/portfolio/IMG_7692.jpeg" -}}
 
 <main id="content">
@@ -46,7 +47,7 @@
         <p class="lead">We are planter specialists — not a generic landscape company. Every container garden and planter is designed by a trained horticulturist for your light, scale, and brand.</p>
       </div>
 
-      <div class="tdh-grid tdh-grid--3">
+      <div class="tdh-grid tdh-grid--2">
         <a class="tdh-card" href="{{ "services/commercial/" | relURL }}" aria-label="Commercial planter services in Tyler, TX">
           <div class="tdh-card__img" style="background-image: url('{{ $serviceCom | absURL }}');"></div>
           <div class="tdh-card__body">
@@ -71,6 +72,15 @@
             <h3>Seasonal Planter Rotations</h3>
             <p>Seasonal color and seasonal flower pots — spring, summer, fall, and holiday planters on a scheduled four-season rotation program.</p>
             <span class="tdh-card__link">Seasonal planter rotations</span>
+          </div>
+        </a>
+
+        <a class="tdh-card" href="{{ "services/planter-design/" | relURL }}" aria-label="Planter design and installation in Tyler, TX">
+          <div class="tdh-card__img" style="background-image: url('{{ $serviceDesign | absURL }}');"></div>
+          <div class="tdh-card__body">
+            <h3>Planter Design &amp; Installation</h3>
+            <p>Custom planter design and installation in Tyler, TX — every container garden is designed by a trained horticulturist for your light, scale, and brand.</p>
+            <span class="tdh-card__link">Planter design &amp; installation</span>
           </div>
         </a>
       </div>
