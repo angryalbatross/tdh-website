@@ -25,6 +25,7 @@ hugo --minify
   - `/service-area/bullard/`
   - `/service-area/whitehouse/`
   - `/service-area/lindale/`
+  - `/service-area/longview/`
 - `/about/` About
 - `/contact/` Contact
 

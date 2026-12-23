@@ -4,6 +4,7 @@
       <div class="tdh-footer__brand">
         <img src="{{ "logo.png" | absURL }}" alt="Third Day Horticulture">
         <p>Specialists in container gardens, commercial planters, and seasonal planter rotations for {{ .Site.Params.city }} and greater East Texas.</p>
+        <p><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p>
         <p><a class="tdh-btn tdh-btn--outline" href="{{ "contact/" | absURL }}" style="color: var(--tdh-white) !important; border-color: rgba(255,255,255,0.6);">Request a Consultation</a></p>
       </div>
 
@@ -28,9 +29,12 @@
       <div>
         <h4>Service Area</h4>
         <ul>
-          <li>Tyler, TX</li>
-          <li>Longview &amp; Lindale</li>
-          <li>Whitehouse, Bullard, Flint</li>
+          <li><a href="{{ "service-area/tyler/" | absURL }}">Tyler, TX</a></li>
+          <li><a href="{{ "service-area/longview/" | absURL }}">Longview, TX</a></li>
+          <li><a href="{{ "service-area/lindale/" | absURL }}">Lindale, TX</a></li>
+          <li><a href="{{ "service-area/whitehouse/" | absURL }}">Whitehouse, TX</a></li>
+          <li><a href="{{ "service-area/bullard/" | absURL }}">Bullard, TX</a></li>
+          <li><a href="{{ "service-area/flint/" | absURL }}">Flint, TX</a></li>
           <li>Greater East Texas</li>
         </ul>
       </div>

@@ -27,4 +27,4 @@ Whitehouse is one of the faster-growing communities around Tyler, and we regular
 
 ### Work with a horticulturist
 
-Every Whitehouse planter we install is designed by a trained horticulturist — so the plant selection, sun exposure, and water needs are built for East Texas, not guessed at. See [planter design &amp; installation](../../services/planter-design/) for the full process, or [request a consultation](../../contact/).
+Every Whitehouse planter we install is designed by a trained horticulturist — so the plant selection, sun exposure, and water needs are built for East Texas, not guessed at. See [planter design & installation](../../services/planter-design/) for the full process, or [request a consultation](../../contact/).

@@ -5,7 +5,7 @@ layout = "single"
 type = "service-area"
 city = "Tyler"
 eyebrow = "Tyler, Texas"
-h1 = "Container gardens &amp; planters in Tyler, TX."
+h1 = "Container gardens & planters in Tyler, TX."
 heroLead = "Third Day Horticulture is based in Tyler — it’s where most of our work lives. From hospital entrances on South Broadway to country clubs, offices, and fine homes throughout Smith County, we design, install, and maintain the container gardens and commercial planters that make Tyler properties look cared for."
 heroImage = "img/portfolio/IMG_7687.JPG"
 metaTitle = "Container Gardens in Tyler, TX | Third Day Horticulture"
@@ -31,4 +31,4 @@ For Tyler homeowners, we design and install residential container gardens — fr
 - [Commercial planter services](../../services/commercial/) — business entrance planters, office planters, courtyard programs
 - [Residential container gardens](../../services/residential/) — porch planters, patio pots, custom outdoor planters
 - [Seasonal planter rotations](../../services/seasonal-rotations/) — spring, summer, fall, and holiday installs
-- [Planter design &amp; installation](../../services/planter-design/) — one-time custom container garden design
+- [Planter design & installation](../../services/planter-design/) — one-time custom container garden design

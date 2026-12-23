@@ -7,7 +7,7 @@
     <div class="tdh-container">
       <div class="tdh-banner__inner">
         <span class="eyebrow" style="color: #cfe4d3;">{{ .Params.eyebrow | default "Service Area · East Texas" }}</span>
-        <h1>{{ .Params.h1 | default .Title }}</h1>
+        <h1>{{ (.Params.h1 | default .Title) | htmlUnescape }}</h1>
         {{ with .Params.heroLead }}<p class="lead">{{ . | markdownify }}</p>{{ end }}
         <div style="margin-top: 22px; display: flex; gap: 12px; flex-wrap: wrap;">
           <a class="tdh-btn tdh-btn--primary" href="{{ "contact/" | relURL }}">Request a Consultation</a>
