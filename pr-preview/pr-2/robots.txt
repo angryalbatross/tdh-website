@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://angryalbatross.github.io/tdh-website/pr-preview/pr-2/sitemap.xml
