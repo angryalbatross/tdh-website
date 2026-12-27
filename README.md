@@ -16,9 +16,11 @@ hugo --minify
 - `/services/` Services (overview)
   - `/services/commercial/` — Commercial Planter Services in Tyler, TX
   - `/services/residential/` — Residential Container Gardens in Tyler, TX
-  - `/services/seasonal-rotations/` — Seasonal Planter Rotations in Tyler, TX
+  - `/services/seasonal-rotations/` — Seasonal Color & Planter Rotations in Tyler, TX
   - `/services/planter-design/` — Planter Design & Installation in Tyler, TX
   - `/services/restaurant-planters/` — Restaurant Outdoor Planter Service in Tyler, TX
+  - `/services/holiday-planters/` — Holiday & Christmas Planters in Tyler, TX
+  - `/services/medical-office-planters/` — Medical, Dental & Healthcare Office Planter Services in Tyler, TX
 - `/gallery/` Gallery (`/projects/` redirects here)
 - `/service-area/` Service Area
   - `/service-area/tyler/`
