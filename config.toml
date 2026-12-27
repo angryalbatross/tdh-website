@@ -52,6 +52,12 @@ disableKinds = ["taxonomy", "term"]
     weight = 14
 
 [[menu.main]]
+    name = "Restaurant Planters"
+    parent = "Services"
+    url    = "/services/restaurant-planters/"
+    weight = 15
+
+[[menu.main]]
     name = "Gallery"
     url  = "/gallery/"
     weight = 20
@@ -89,9 +95,13 @@ disableKinds = ["taxonomy", "term"]
     url  = "/services/planter-design/"
     weight = 4
 [[menu.footerServices]]
+    name = "Restaurant Outdoor Planters"
+    url  = "/services/restaurant-planters/"
+    weight = 5
+[[menu.footerServices]]
     name = "All Services"
     url  = "/services/"
-    weight = 5
+    weight = 6
 
 [[menu.footerCompany]]
     name = "About"

@@ -661,3 +661,51 @@ body { padding-top: 0 !important; }
 
 /* Keep legacy helper classes from old CSS from causing collapse */
 .intro { margin: 0; }
+
+/* Pricing tables for commercial planter programs */
+.tdh-pricing {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(20px, 3vw, 36px);
+}
+.tdh-pricing__card {
+  background: var(--tdh-white);
+  border: 1px solid var(--tdh-rule);
+  border-radius: var(--tdh-radius);
+  box-shadow: var(--tdh-shadow-sm);
+  padding: clamp(24px, 3vw, 36px);
+}
+.tdh-pricing__card h3 { margin-bottom: 10px; }
+.tdh-pricing__card p { color: var(--tdh-muted); }
+.tdh-pricing__table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+.tdh-pricing__table th,
+.tdh-pricing__table td {
+  text-align: left;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--tdh-rule);
+  vertical-align: top;
+}
+.tdh-pricing__table th {
+  font-family: var(--tdh-sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--tdh-muted);
+  font-weight: 600;
+}
+.tdh-pricing__table td:last-child,
+.tdh-pricing__table th:last-child {
+  text-align: right;
+  font-weight: 600;
+  color: var(--tdh-green-900);
+  white-space: nowrap;
+  padding-left: 16px;
+}
+.tdh-pricing__table tbody tr:last-child td { border-bottom: 0; }
+@media (max-width: 800px) {
+  .tdh-pricing { grid-template-columns: 1fr; }
+}

@@ -16,12 +16,12 @@ ctaHeadline = "Let’s plan planters for your Lindale, TX business."
 
 ### Commercial planter services in Lindale
 
-Lindale has the kind of independent retail and hospitality that benefits most from good planters — a restaurant entrance with well-designed pots reads as “this place is cared for” before anyone opens the menu. We work with Lindale restaurants, retail storefronts, medical offices, and churches.
+Lindale has the kind of independent retail and hospitality that benefits most from good planters — a restaurant entrance with well-designed pots reads as “this place is cared for” before anyone opens the menu. We work with Lindale restaurants, retail storefronts, medical offices, and churches. See our [restaurant outdoor planter service](../../services/restaurant-planters/) for patio and entryway programs built around zero staff watering.
 
 ### What Lindale business owners ask for
 
 - Business entrance planters and storefront pots
-- Patio planters for restaurants and coffee shops
+- [Patio planters for restaurants and coffee shops](../../services/restaurant-planters/)
 - Seasonal flower pots — rotated for spring, summer, fall, and holidays
 - Holiday planters, including custom commercial holiday installs
 

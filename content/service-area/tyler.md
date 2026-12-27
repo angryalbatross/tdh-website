@@ -29,6 +29,7 @@ For Tyler homeowners, we design and install residential container gardens — fr
 ### What we do in Tyler
 
 - [Commercial planter services](../../services/commercial/) — business entrance planters, office planters, courtyard programs
+- [Restaurant outdoor planter service](../../services/restaurant-planters/) — restaurant patio planters and commercial entryway planters with monthly care
 - [Residential container gardens](../../services/residential/) — porch planters, patio pots, custom outdoor planters
 - [Seasonal planter rotations](../../services/seasonal-rotations/) — spring, summer, fall, and holiday installs
 - [Planter design & installation](../../services/planter-design/) — one-time custom container garden design
