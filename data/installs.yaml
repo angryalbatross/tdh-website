@@ -1,0 +1,74 @@
+# Recent commercial container planter installs.
+# Source photos live in assets/img/installs and are resized at build time.
+- file: tdh-portfolio-01.jpg
+  season: Holiday
+  title: Blue glazed holiday planter
+  alt: "Holiday commercial planter in a blue glazed pot with a tall evergreen, wooden white Christmas tree, dusty miller, lamb's ear, and wintergreen"
+- file: tdh-portfolio-02.jpg
+  season: Holiday
+  title: Evergreen holiday planter
+  alt: "Holiday commercial planter in a weathered pot with a tall evergreen, wooden Christmas tree accent, dusty miller, lamb's ear, and red-berried wintergreen"
+- file: tdh-portfolio-04.jpg
+  season: Holiday
+  title: JOY trough with Japanese maple
+  alt: "Holiday commercial planter in a long wooden trough with a red Japanese maple, JOY sign, evergreens, dusty miller, pansies, and ornamental kale"
+- file: tdh-portfolio-05.jpg
+  season: Holiday
+  title: Snowman trough planter
+  alt: "Holiday commercial planter in a wooden trough with a snowman figure, Japanese maple, evergreens, dusty miller, and purple pansies"
+- file: tdh-portfolio-06.jpg
+  season: Holiday
+  title: White Christmas tree urn
+  alt: "Holiday urn with a white Christmas tree, cardinals, dusty miller, a conifer, ornamental kale, and wintergreen"
+- file: tdh-portfolio-07.jpg
+  season: Holiday
+  title: Ceramic snowman urn
+  alt: "Holiday planter in a cream urn with a stacked ceramic snowman, silvery shrub, spruce, ornamental kale, and pansies"
+- file: tdh-portfolio-08.jpg
+  season: Holiday
+  title: White urns at a storefront
+  alt: "Holiday commercial planters at an East Texas storefront: two tall white urns and a bowl with white trees, mini conifers, and pansies"
+- file: tdh-portfolio-15.jpg
+  season: Holiday
+  title: Storefront conifer planters
+  alt: "Winter commercial storefront planters in white containers with conifers, dusty miller, pansies, and cyclamen"
+- file: tdh-portfolio-20.jpg
+  season: Holiday
+  title: Brick-wall trough under a lantern
+  alt: "Long wooden trough planter with conifers, dusty miller, pansies, and cyclamen under a lantern on a brick commercial wall"
+- file: tdh-portfolio-10.jpg
+  season: Fall
+  title: Orange pumpkin and celosia
+  alt: "Fall commercial planter with an orange pumpkin, pink celosia, dusty miller, ornamental grasses, and sedum"
+- file: tdh-portfolio-11.jpg
+  season: Fall
+  title: Pumpkin and croton bowl
+  alt: "Fall commercial planter in a concrete bowl with an orange pumpkin, croton, ornamental peppers, and dusty miller"
+- file: tdh-portfolio-12.jpg
+  season: Fall
+  title: White pumpkins at a building entry
+  alt: "Fall commercial planters at a building entry with white pumpkins, crotons, ornamental grasses, and white containers"
+- file: tdh-portfolio-13.jpg
+  season: Fall
+  title: Kale and dusty miller trough
+  alt: "Fall commercial planter in a long wooden trough with a Japanese maple, dusty miller, ornamental kale, and pansies"
+- file: tdh-portfolio-17.jpg
+  season: Fall
+  title: Croton and pumpkin trough
+  alt: "Fall commercial planter in a long wooden trough with crotons, dusty miller, white pumpkins, and pansies"
+- file: tdh-portfolio-14.jpg
+  season: Year-round
+  title: Conifer pair on a walkway
+  alt: "Pair of commercial walkway planters with upright conifers, dusty miller, lime sweet potato vine, and pansies"
+- file: tdh-portfolio-16.jpg
+  season: Year-round
+  title: Caladium trough at a brick wall
+  alt: "Long wooden trough planter with caladiums and evergreens beside a brick commercial wall and lantern"
+- file: tdh-portfolio-18.jpg
+  season: Year-round
+  title: Tropical white urn
+  alt: "Tall white urn with tropical foliage, caladium, and trailing pothos at a brick commercial entry"
+- file: tdh-portfolio-19.jpg
+  season: Year-round
+  title: Courtyard bowls with agave
+  alt: "Summer commercial courtyard planters in white bowls with agave, pink annuals, and sweet potato vine"

@@ -3,7 +3,7 @@
 <main id="content">
 
   <section class="tdh-banner">
-    <div class="tdh-banner__media" style="background-image: url('{{ "img/portfolio/IMG_7739.JPG" | absURL }}');"></div>
+    <div class="tdh-banner__media" style="background-image: url('{{ partial "install-bg.html" "tdh-portfolio-15.jpg" }}');"></div>
     <div class="tdh-container">
       <div class="tdh-banner__inner">
         <span class="eyebrow" style="color: #cfe4d3;">Restaurant Outdoor Planter Service &middot; Tyler, TX</span>
@@ -31,7 +31,15 @@
   <section class="tdh-section">
     <div class="tdh-container">
       <div class="tdh-split">
-        <div class="tdh-split__media" style="background-image: url('{{ "img/portfolio/GLWP8758.JPG" | absURL }}');"></div>
+        <div class="tdh-split__media tdh-split__media--photo">
+          {{ partial "install-picture.html" (dict
+            "file" "tdh-portfolio-16.jpg"
+            "alt" "Long wooden trough planter with caladiums and evergreens beside a brick commercial wall and lantern"
+            "class" "tdh-photo"
+            "sizes" "(max-width: 800px) 100vw, 45vw"
+            "eager" true
+          ) }}
+        </div>
         <div>
           <span class="eyebrow">Built for Restaurant Owners &amp; GMs</span>
           <h2>Patio and entryway planters that stay guest-ready.</h2>
@@ -158,8 +166,7 @@
 
   <section class="tdh-section tdh-section--alt">
     <div class="tdh-container">
-      <div class="tdh-split tdh-split--reverse">
-        <div class="tdh-split__media" style="background-image: url('{{ "img/portfolio/IMG_7687.JPG" | absURL }}');"></div>
+      <div class="tdh-narrow">
         <div>
           <span class="eyebrow">Horticulturist-Led Design</span>
           <h2>East Texas heat-tolerant palettes, designed by a trained horticulturist.</h2>

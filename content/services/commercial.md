@@ -6,7 +6,7 @@ type = "services"
 layout = "commercial"
 metaTitle = "Commercial Planter Services in Tyler, TX | Third Day Horticulture"
 metaDescription = "Commercial planter services in Tyler, TX. Business entrance planters, office planters, and seasonal planters for hospitals, country clubs, and offices across East Texas."
-ogImage = "img/portfolio/IMG_7979.jpeg"
+ogImage = "tdh-portfolio-14.jpg"
 
 [[faq]]
 q = "Do you provide commercial planter services in Tyler, TX?"

@@ -3,7 +3,7 @@
 <main id="content">
 
   <section class="tdh-banner">
-    <div class="tdh-banner__media" style="background-image: url('{{ "img/portfolio/IMG_7979.jpeg" | absURL }}');"></div>
+    <div class="tdh-banner__media" style="background-image: url('{{ partial "install-bg.html" "tdh-portfolio-14.jpg" }}');"></div>
     <div class="tdh-container">
       <div class="tdh-banner__inner">
         <span class="eyebrow" style="color: #cfe4d3;">Commercial Planter Services &middot; Tyler, TX</span>
@@ -20,7 +20,15 @@
   <section class="tdh-section">
     <div class="tdh-container">
       <div class="tdh-split">
-        <div class="tdh-split__media" style="background-image: url('{{ "img/portfolio/IMG_7687.JPG" | absURL }}');"></div>
+        <div class="tdh-split__media tdh-split__media--photo">
+          {{ partial "install-picture.html" (dict
+            "file" "tdh-portfolio-20.jpg"
+            "alt" "Long wooden trough planter with conifers, dusty miller, pansies, and cyclamen under a lantern on a brick commercial wall"
+            "class" "tdh-photo"
+            "sizes" "(max-width: 800px) 100vw, 45vw"
+            "eager" true
+          ) }}
+        </div>
         <div>
           <span class="eyebrow">Commercial Planter Services</span>
           <h2>Business entrance planters, office planters, and full commercial programs.</h2>

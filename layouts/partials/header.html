@@ -24,7 +24,11 @@
 
   {{- $ogImage := .Site.Params.ogImage -}}
   {{- with .Params.ogImage -}}{{- $ogImage = . -}}{{- end -}}
+  {{- if eq .Kind "404" -}}{{- $ogImage = "img/portfolio/IMG_3925.JPG" -}}{{- end -}}
   {{- $ogImageURL := absURL $ogImage -}}
+  {{- if hasPrefix $ogImage "tdh-portfolio-" -}}
+    {{- $ogImageURL = partial "install-bg.html" $ogImage | absURL -}}
+  {{- end -}}
 
   <!-- Open Graph -->
   <meta property="og:site_name" content="{{ .Site.Title }}">

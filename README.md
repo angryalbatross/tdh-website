@@ -41,23 +41,21 @@ hugo --minify
 ## Project structure
 
 - `content/` — Page front-matter (routes, meta titles/descriptions)
-- `data/projects/*.yaml` — Gallery items (title, subtitle, category, img/preview)
+- `data/projects/*.yaml` — Earlier gallery items (title, subtitle, category, img/preview)
+- `data/installs.yaml` — Recent commercial planter installs, grouped by season
 - `layouts/` — Section templates (home, services, about, contact, gallery)
 - `layouts/partials/header.html` + `footer.html` — Site-wide layout shell, overrides the minimal theme
 - `static/css/tdh.css` — Custom design system (overrides theme + bootstrap)
-- `static/img/portfolio/` — All photography used on the site (reused from the original `projects` data)
+- `static/img/portfolio/` — Earlier site photography
+- `assets/img/installs/` — Recent install photos; Hugo resizes these to WebP/JPEG at 600, 1200, and 1800 widths
 
 ## Reused assets
 
-All imagery comes from the existing `static/img/portfolio/` directory — no new stock images introduced. Key roles:
+Recent commercial install photos live in `assets/img/installs/` and are served through Hugo image processing. Earlier site photography remains in `static/img/portfolio/`. Key roles:
 
-- `IMG_7687.JPG` — hero, banners, commercial
-- `IMG_7979.jpeg` — commercial services
-- `EABS8299.JPG` — residential services
-- `IMG_0062.JPG` — seasonal rotations
-- `IMG_7692.jpeg` — About / founder
-- `IMG_7734.JPG`, `IMG_7685.JPG`, `IMG_0012.JPG` — seasonal cards
-- Remaining `portfolio/*.JPG|jpeg` — gallery
+- `assets/img/installs/tdh-portfolio-*.jpg` — the 18 recent install photos. The gallery shows all 18. Each marketing page uses its own photo; listing pages drop card images rather than reuse a photo.
+- Earlier `static/img/portfolio/` photos are assigned to one marketing page each, or appear only in the gallery’s earlier-projects section.
+- `logo.png` is site chrome and appears on every page.
 
 ## Missing / recommended assets
 
@@ -66,7 +64,7 @@ Worth sourcing on the client's next shoot:
 1. Headshot of Alison Burgett (Founder) for the About page split
 2. Wide horizontal hero-oriented photographs (current library is mostly vertical hospital shots)
 3. Country club entry planter photography (currently implied, not pictured)
-4. Winter / holiday container installs (referenced in Seasonal Rotations)
+4. Additional winter / holiday container installs beyond the current gallery set
 5. "Before / after" residential examples
 
 ## Metadata / SEO

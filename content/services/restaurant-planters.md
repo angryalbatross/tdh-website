@@ -6,7 +6,7 @@ type = "services"
 layout = "restaurant-planters"
 metaTitle = "Restaurant Outdoor Planter Service in Tyler, TX | Third Day Horticulture"
 metaDescription = "Restaurant outdoor planter service in Tyler, TX. Patio planters and commercial entryway planters with monthly care, watering, and seasonal refreshes for restaurants across East Texas."
-ogImage = "img/portfolio/IMG_7739.JPG"
+ogImage = "tdh-portfolio-15.jpg"
 
 [[faq]]
 q = "Do you provide restaurant outdoor planter service in Tyler, TX?"

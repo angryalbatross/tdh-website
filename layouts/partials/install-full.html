@@ -1,0 +1,7 @@
+{{- $img := resources.Get (printf "img/installs/%s" .) -}}
+{{- if not $img -}}
+  {{- errorf "Missing install photo %s" . -}}
+{{- end -}}
+{{- $w := 1800 -}}
+{{- if gt $w $img.Width -}}{{- $w = $img.Width -}}{{- end -}}
+{{- ($img.Resize (printf "%dx jpg q72" $w)).RelPermalink -}}

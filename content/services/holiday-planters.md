@@ -6,7 +6,7 @@ type = "services"
 layout = "holiday-planters"
 metaTitle = "Holiday & Christmas Planters in Tyler, TX | Third Day Horticulture"
 metaDescription = "Holiday and Christmas planters in Tyler, TX. Winter commercial entryway planters and residential front-porch displays, with a seamless transition from fall to holiday to spring across East Texas."
-ogImage = "img/portfolio/IMG_0012.JPG"
+ogImage = "tdh-portfolio-04.jpg"
 
 [[faq]]
 q = "Do you install holiday and Christmas planters in Tyler, TX?"

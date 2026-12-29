@@ -7,10 +7,10 @@ city = "Bullard"
 eyebrow = "Bullard, Texas"
 h1 = "Container gardens in Bullard, TX."
 heroLead = "Bullard has some of the most beautiful homes and lake properties in East Texas — and many of them deserve planters that match. Third Day Horticulture designs and installs container gardens for Bullard homes, camps, and local businesses."
-heroImage = "img/portfolio/IDSF1690.JPG"
+heroImage = "img/portfolio/IMG_7734.JPG"
 metaTitle = "Container Gardens in Bullard, TX | Third Day Horticulture"
 metaDescription = "Container gardens in Bullard, TX. Custom outdoor planters, porch planters, patio pots, and seasonal planter rotations for Bullard homes and businesses."
-ogImage = "img/portfolio/IDSF1690.JPG"
+ogImage = "img/portfolio/IMG_7734.JPG"
 ctaHeadline = "Let’s design planters for your Bullard, TX property."
 +++
 

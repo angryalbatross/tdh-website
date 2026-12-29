@@ -7,10 +7,10 @@ city = "Flint"
 eyebrow = "Flint, Texas"
 h1 = "Planter services in Flint, TX."
 heroLead = "Just south of Tyler, Flint homeowners and business owners want the same quality of planters as downtown — without having to drive into Tyler for them. Third Day Horticulture provides container gardens, commercial planters, and seasonal rotations to Flint, TX."
-heroImage = "img/portfolio/EABS8299.JPG"
+heroImage = "img/portfolio/IMG_7731.JPG"
 metaTitle = "Planter Services in Flint, TX | Third Day Horticulture"
 metaDescription = "Planter services in Flint, TX. Container gardens, custom outdoor planters, and seasonal planter rotations for businesses and homes south of Tyler."
-ogImage = "img/portfolio/EABS8299.JPG"
+ogImage = "img/portfolio/IMG_7731.JPG"
 ctaHeadline = "Serving Flint, TX from our Tyler studio."
 +++
 

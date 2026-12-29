@@ -3,18 +3,67 @@
 <main id="content">
 
   <section class="tdh-banner">
-    <div class="tdh-banner__media" style="background-image: url('{{ "img/portfolio/IMG_7687.JPG" | absURL }}');"></div>
+    <div class="tdh-banner__media"></div>
     <div class="tdh-container">
       <div class="tdh-banner__inner">
         <span class="eyebrow" style="color: #cfe4d3;">Project Gallery &middot; Tyler, TX</span>
         <h1>Container garden projects in Tyler, TX.</h1>
-        <p class="lead">Commercial planter examples, seasonal planter rotations, and residential container garden ideas from across Tyler and East Texas.</p>
+        <p class="lead">Recent commercial planter installs, holiday and fall seasonal color, and earlier container garden projects from across Tyler and East Texas.</p>
       </div>
     </div>
   </section>
 
   <section class="tdh-section">
     <div class="tdh-container">
+      <div class="tdh-center tdh-narrow" style="margin-bottom: 36px;">
+        <span class="eyebrow">Recent Commercial Installs</span>
+        <h2>Holiday, fall, and year-round planters.</h2>
+        <p class="lead">These are recent Third Day Horticulture container planter installs. Click any photo to enlarge it.</p>
+      </div>
+
+      <div class="tdh-filters" id="tdh-season-filters">
+        <button class="tdh-filter is-active" data-filter="all" type="button">All</button>
+        <button class="tdh-filter" data-filter="Holiday" type="button">Holiday</button>
+        <button class="tdh-filter" data-filter="Fall" type="button">Fall</button>
+        <button class="tdh-filter" data-filter="Year-round" type="button">Year-round / Summer</button>
+      </div>
+
+      {{ $seasons := slice "Holiday" "Fall" "Year-round" }}
+      {{ $seasonLabels := dict "Holiday" "Holiday planters" "Fall" "Fall planters" "Year-round" "Year-round and summer planters" }}
+      {{ range $season := $seasons }}
+        <div class="tdh-install-group" data-season-group="{{ $season }}">
+          <h3 class="tdh-install-group__title">{{ index $seasonLabels $season }}</h3>
+          <div class="tdh-gallery tdh-gallery--installs">
+            {{ range $i, $item := where $.Site.Data.installs "season" $season }}
+              {{ $full := partial "install-full.html" $item.file }}
+              <a class="tdh-gallery__tile tdh-gallery__tile--photo"
+                 data-season="{{ $item.season }}"
+                 data-lightbox="1"
+                 data-src="{{ $full }}"
+                 data-caption="{{ $item.alt }}"
+                 href="{{ $full }}"
+                 aria-label="{{ $item.alt }}">
+                {{ partial "install-picture.html" (dict
+                  "file" $item.file
+                  "alt" $item.alt
+                  "sizes" "(max-width: 520px) 100vw, (max-width: 900px) 50vw, 33vw"
+                  "eager" (and (eq $season "Holiday") (lt $i 3))
+                ) }}
+                <span class="tdh-gallery__caption">{{ .title }}</span>
+              </a>
+            {{ end }}
+          </div>
+        </div>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="tdh-section tdh-section--alt">
+    <div class="tdh-container">
+      <div class="tdh-center tdh-narrow" style="margin-bottom: 36px;">
+        <span class="eyebrow">Earlier Gallery</span>
+        <h2>More container garden and planter projects.</h2>
+      </div>
 
       <div class="tdh-filters" id="tdh-filters">
         <button class="tdh-filter is-active" data-filter="all" type="button">All</button>
@@ -59,6 +108,20 @@
 
 <script>
 (function(){
+  var seasonFilters = document.querySelectorAll('#tdh-season-filters .tdh-filter');
+  var seasonGroups  = document.querySelectorAll('[data-season-group]');
+  seasonFilters.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      seasonFilters.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      var f = btn.getAttribute('data-filter');
+      seasonGroups.forEach(function(group){
+        var season = group.getAttribute('data-season-group');
+        group.style.display = (f === 'all' || season === f) ? '' : 'none';
+      });
+    });
+  });
+
   var filters = document.querySelectorAll('#tdh-filters .tdh-filter');
   var tiles   = document.querySelectorAll('#tdh-gallery .tdh-gallery__tile');
   filters.forEach(function(btn){

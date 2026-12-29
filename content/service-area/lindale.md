@@ -7,10 +7,10 @@ city = "Lindale"
 eyebrow = "Lindale, Texas"
 h1 = "Commercial planters in Lindale, TX."
 heroLead = "Lindale’s growing downtown and commercial corridors along I-20 deserve planters that match the effort businesses put into their interiors. Third Day Horticulture provides commercial planter services in Lindale, TX — from storefront pots to full seasonal rotation programs."
-heroImage = "img/portfolio/IMG_7979.jpeg"
+heroImage = "img/portfolio/IMG_7683.JPG"
 metaTitle = "Commercial Planters in Lindale, TX | Third Day Horticulture"
 metaDescription = "Commercial planters in Lindale, TX. Business entrance planters, storefront pots, and seasonal planter rotations for Lindale offices, retail, and local businesses."
-ogImage = "img/portfolio/IMG_7979.jpeg"
+ogImage = "img/portfolio/IMG_7683.JPG"
 ctaHeadline = "Let’s plan planters for your Lindale, TX business."
 +++
 

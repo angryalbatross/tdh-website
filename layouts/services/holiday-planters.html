@@ -3,7 +3,7 @@
 <main id="content">
 
   <section class="tdh-banner">
-    <div class="tdh-banner__media" style="background-image: url('{{ "img/portfolio/IMG_0012.JPG" | absURL }}');"></div>
+    <div class="tdh-banner__media" style="background-image: url('{{ partial "install-bg.html" "tdh-portfolio-04.jpg" }}');"></div>
     <div class="tdh-container">
       <div class="tdh-banner__inner">
         <span class="eyebrow" style="color: #cfe4d3;">Holiday &amp; Christmas Planters &middot; Tyler, TX</span>
@@ -20,7 +20,15 @@
   <section class="tdh-section">
     <div class="tdh-container">
       <div class="tdh-split">
-        <div class="tdh-split__media" style="background-image: url('{{ "img/portfolio/IMG_0096.JPG" | absURL }}');"></div>
+        <div class="tdh-split__media tdh-split__media--photo">
+          {{ partial "install-picture.html" (dict
+            "file" "tdh-portfolio-08.jpg"
+            "alt" "Holiday commercial planters at an East Texas storefront: two tall white urns and a bowl with white trees, mini conifers, and pansies"
+            "class" "tdh-photo"
+            "sizes" "(max-width: 800px) 100vw, 45vw"
+            "eager" true
+          ) }}
+        </div>
         <div>
           <span class="eyebrow">Commercial Entryways &amp; Front Porches</span>
           <h2>Holiday planters that make the arrival feel finished.</h2>
@@ -34,6 +42,18 @@
           </ul>
           <p style="margin-top: 22px;">Holiday planters sit inside our <a href="{{ "services/seasonal-rotations/" | relURL }}">seasonal color and planter rotations</a>, so the entry does not go bare between Thanksgiving and spring.</p>
         </div>
+      </div>
+      <div class="tdh-gallery tdh-gallery--installs" style="margin-top: 36px;">
+        {{ range $file := slice "tdh-portfolio-02.jpg" "tdh-portfolio-05.jpg" "tdh-portfolio-06.jpg" "tdh-portfolio-07.jpg" }}
+          {{ $item := index (where $.Site.Data.installs "file" $file) 0 }}
+          <div class="tdh-gallery__tile tdh-gallery__tile--photo">
+            {{ partial "install-picture.html" (dict
+              "file" $item.file
+              "alt" $item.alt
+              "sizes" "(max-width: 520px) 100vw, (max-width: 900px) 50vw, 33vw"
+            ) }}
+          </div>
+        {{ end }}
       </div>
     </div>
   </section>

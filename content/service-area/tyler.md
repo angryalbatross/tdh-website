@@ -7,10 +7,10 @@ city = "Tyler"
 eyebrow = "Tyler, Texas"
 h1 = "Container gardens & planters in Tyler, TX."
 heroLead = "Third Day Horticulture is based in Tyler — it’s where most of our work lives. From hospital entrances on South Broadway to country clubs, offices, and fine homes throughout Smith County, we design, install, and maintain the container gardens and commercial planters that make Tyler properties look cared for."
-heroImage = "img/portfolio/IMG_7687.JPG"
+heroImage = "img/portfolio/IMG_7016.JPG"
 metaTitle = "Container Gardens in Tyler, TX | Third Day Horticulture"
 metaDescription = "Container gardens, planters, and floral pots in Tyler, TX. Commercial and residential container garden services, planter design, and seasonal planter rotations."
-ogImage = "img/portfolio/IMG_7687.JPG"
+ogImage = "img/portfolio/IMG_7016.JPG"
 ctaHeadline = "Let’s plan your Tyler, TX container gardens."
 +++
 

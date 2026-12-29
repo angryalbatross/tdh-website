@@ -6,7 +6,7 @@ type = "services"
 layout = "seasonal-rotations"
 metaTitle = "Seasonal Color & Planter Rotations in Tyler, TX | Third Day Horticulture"
 metaDescription = "Seasonal color and planter rotations in Tyler, TX. Spring, summer, fall, and holiday seasonal color for businesses and homes across East Texas, with published refresh and monthly care pricing."
-ogImage = "img/portfolio/IMG_0062.JPG"
+ogImage = "tdh-portfolio-13.jpg"
 
 [[faq]]
 q = "What is seasonal color in Tyler, TX?"
