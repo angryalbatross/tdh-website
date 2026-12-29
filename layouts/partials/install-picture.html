@@ -1,0 +1,46 @@
+{{- $file := .file -}}
+{{- $alt := .alt | default "" -}}
+{{- $class := .class | default "" -}}
+{{- $sizes := .sizes | default "(max-width: 700px) 100vw, 33vw" -}}
+{{- $eager := .eager | default false -}}
+{{- $img := resources.Get (printf "img/installs/%s" $file) -}}
+{{- if not $img -}}
+  {{- errorf "Missing install photo %s" $file -}}
+{{- end -}}
+{{- $max := $img.Width -}}
+{{- $w600 := 600 -}}
+{{- $w1200 := 1200 -}}
+{{- $w1800 := 1800 -}}
+{{- if gt $w600 $max -}}{{- $w600 = $max -}}{{- end -}}
+{{- if gt $w1200 $max -}}{{- $w1200 = $max -}}{{- end -}}
+{{- if gt $w1800 $max -}}{{- $w1800 = $max -}}{{- end -}}
+{{- $j600 := $img.Resize (printf "%dx jpg q72" $w600) -}}
+{{- $j1200 := $img.Resize (printf "%dx jpg q72" $w1200) -}}
+{{- $j1800 := $img.Resize (printf "%dx jpg q72" $w1800) -}}
+{{- $p600 := $img.Resize (printf "%dx webp q68" $w600) -}}
+{{- $p1200 := $img.Resize (printf "%dx webp q68" $w1200) -}}
+{{- $p1800 := $img.Resize (printf "%dx webp q68" $w1800) -}}
+{{- $fallback := $j1200 -}}
+{{- $jpegSrcset := printf "%s %dw, %s %dw" $j600.RelPermalink $j600.Width $j1200.RelPermalink $j1200.Width -}}
+{{- $webpSrcset := printf "%s %dw, %s %dw" $p600.RelPermalink $p600.Width $p1200.RelPermalink $p1200.Width -}}
+{{- if ne $w1800 $w1200 -}}
+  {{- $jpegSrcset = printf "%s, %s %dw" $jpegSrcset $j1800.RelPermalink $j1800.Width -}}
+  {{- $webpSrcset = printf "%s, %s %dw" $webpSrcset $p1800.RelPermalink $p1800.Width -}}
+{{- end -}}
+{{- if eq $w600 $w1200 -}}
+  {{- $jpegSrcset = printf "%s %dw" $j600.RelPermalink $j600.Width -}}
+  {{- $webpSrcset = printf "%s %dw" $p600.RelPermalink $p600.Width -}}
+  {{- $fallback = $j600 -}}
+{{- end -}}
+<picture{{ with $class }} class="{{ . }}"{{ end }}>
+  <source type="image/webp"
+          srcset="{{ $webpSrcset }}"
+          sizes="{{ $sizes }}">
+  <img src="{{ $fallback.RelPermalink }}"
+       srcset="{{ $jpegSrcset }}"
+       sizes="{{ $sizes }}"
+       width="{{ $fallback.Width }}"
+       height="{{ $fallback.Height }}"
+       alt="{{ $alt }}"
+       {{ if $eager }}loading="eager" fetchpriority="high"{{ else }}loading="lazy" decoding="async"{{ end }}>
+</picture>

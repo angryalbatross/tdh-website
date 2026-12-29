@@ -6,7 +6,7 @@ type = "services"
 layout = "medical-office-planters"
 metaTitle = "Medical, Dental & Healthcare Office Planter Services in Tyler, TX | Third Day Horticulture"
 metaDescription = "Medical, dental, and healthcare office planter services in Tyler, TX. Calming entrance planters and office plant service for hospitals, clinics, orthodontists, chiropractors, and med spas across East Texas."
-ogImage = "img/portfolio/IMG_7979.jpeg"
+ogImage = "tdh-portfolio-18.jpg"
 
 [[faq]]
 q = "Do you provide medical and dental office planter services in Tyler, TX?"

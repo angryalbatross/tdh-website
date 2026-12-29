@@ -3,7 +3,7 @@
 <main id="content">
 
   <section class="tdh-banner">
-    <div class="tdh-banner__media" style="background-image: url('{{ "img/portfolio/IMG_0062.JPG" | absURL }}');"></div>
+    <div class="tdh-banner__media" style="background-image: url('{{ partial "install-bg.html" "tdh-portfolio-13.jpg" }}');"></div>
     <div class="tdh-container">
       <div class="tdh-banner__inner">
         <span class="eyebrow" style="color: #cfe4d3;">Seasonal Color &amp; Planter Rotations &middot; Tyler, TX</span>
@@ -27,7 +27,6 @@
       <div class="tdh-grid tdh-grid--4">
 
         <div class="tdh-card">
-          <div class="tdh-card__img" style="background-image: url('{{ "img/portfolio/IMG_7692.jpeg" | absURL }}');"></div>
           <div class="tdh-card__body">
             <h3>Spring Seasonal Color</h3>
             <p>Spring planter installation in Tyler, TX — cool-season color with pansies, snapdragons, early perennials, and bold spring annuals.</p>
@@ -35,7 +34,14 @@
         </div>
 
         <div class="tdh-card">
-          <div class="tdh-card__img" style="background-image: url('{{ "img/portfolio/IMG_7979.jpeg" | absURL }}');"></div>
+          <div class="tdh-card__img tdh-card__img--photo">
+            {{ partial "install-picture.html" (dict
+              "file" "tdh-portfolio-19.jpg"
+              "alt" "Summer commercial courtyard planters in white bowls with agave, pink annuals, and sweet potato vine"
+              "class" "tdh-photo"
+              "sizes" "(max-width: 700px) 100vw, 25vw"
+            ) }}
+          </div>
           <div class="tdh-card__body">
             <h3>Summer Seasonal Color</h3>
             <p>Heat-built tropicals and sun-loving annuals engineered for East Texas humidity — seasonal color that still looks intentional in August.</p>
@@ -43,7 +49,14 @@
         </div>
 
         <div class="tdh-card">
-          <div class="tdh-card__img" style="background-image: url('{{ "img/portfolio/IMG_7685.JPG" | absURL }}');"></div>
+          <div class="tdh-card__img tdh-card__img--photo">
+            {{ partial "install-picture.html" (dict
+              "file" "tdh-portfolio-17.jpg"
+              "alt" "Fall commercial planter in a long wooden trough with crotons, dusty miller, white pumpkins, and pansies"
+              "class" "tdh-photo"
+              "sizes" "(max-width: 700px) 100vw, 25vw"
+            ) }}
+          </div>
           <div class="tdh-card__body">
             <h3>Fall Seasonal Color</h3>
             <p>Fall planter design with warm texture, ornamental grasses, mums, and layered seasonal color for entryways and patios.</p>
@@ -51,7 +64,6 @@
         </div>
 
         <a class="tdh-card" href="{{ "services/holiday-planters/" | relURL }}">
-          <div class="tdh-card__img" style="background-image: url('{{ "img/portfolio/IMG_0012.JPG" | absURL }}');"></div>
           <div class="tdh-card__body">
             <h3>Holiday &amp; Christmas Planters</h3>
             <p>Evergreens, magnolia, berried branches, and holiday planters for commercial entryways and residential front porches.</p>
@@ -66,7 +78,15 @@
   <section class="tdh-section tdh-section--alt">
     <div class="tdh-container">
       <div class="tdh-split">
-        <div class="tdh-split__media" style="background-image: url('{{ "img/portfolio/IMG_7734.JPG" | absURL }}');"></div>
+        <div class="tdh-split__media tdh-split__media--photo">
+          {{ partial "install-picture.html" (dict
+            "file" "tdh-portfolio-12.jpg"
+            "alt" "Fall commercial planters at a building entry with white pumpkins, crotons, ornamental grasses, and white containers"
+            "class" "tdh-photo"
+            "sizes" "(max-width: 800px) 100vw, 45vw"
+            "eager" true
+          ) }}
+        </div>
         <div>
           <span class="eyebrow">How Seasonal Color Works</span>
           <h2>One plan. Four installs. Zero decisions for you.</h2>
@@ -79,6 +99,18 @@
           </ul>
           <p style="margin-top: 22px;">Seasonal color programs pair naturally with <a href="{{ "services/commercial/" | relURL }}">commercial planter services</a>, <a href="{{ "services/residential/" | relURL }}">residential container gardens</a>, <a href="{{ "services/holiday-planters/" | relURL }}">holiday and Christmas planters</a>, and <a href="{{ "services/restaurant-planters/" | relURL }}">restaurant outdoor planter service</a>.</p>
         </div>
+      </div>
+      <div class="tdh-gallery tdh-gallery--installs" style="margin-top: 36px;">
+        {{ range $file := slice "tdh-portfolio-10.jpg" "tdh-portfolio-11.jpg" }}
+          {{ $item := index (where $.Site.Data.installs "file" $file) 0 }}
+          <div class="tdh-gallery__tile tdh-gallery__tile--photo">
+            {{ partial "install-picture.html" (dict
+              "file" $item.file
+              "alt" $item.alt
+              "sizes" "(max-width: 520px) 100vw, (max-width: 900px) 50vw, 33vw"
+            ) }}
+          </div>
+        {{ end }}
       </div>
     </div>
   </section>

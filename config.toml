@@ -173,3 +173,8 @@ disableKinds = ["taxonomy", "term"]
 
 [markup.goldmark.renderer]
     unsafe = true
+
+[imaging]
+    resampleFilter = "Lanczos"
+    quality = 72
+    hint = "photo"

@@ -7,10 +7,10 @@ city = "Longview"
 eyebrow = "Longview, Texas"
 h1 = "Container gardens & planters in Longview, TX."
 heroLead = "Longview’s downtown, medical campuses, and commercial corridors along I-20 and Loop 281 deserve planters that look intentional from the street. Third Day Horticulture designs, installs, and maintains container gardens and commercial planters for Longview businesses and homes."
-heroImage = "img/portfolio/IMG_7979.jpeg"
+heroImage = "img/portfolio/IMG_7675.JPG"
 metaTitle = "Container Gardens in Longview, TX | Third Day Horticulture"
 metaDescription = "Container gardens, commercial planters, and seasonal planter rotations in Longview, TX. Horticulturist-led planter design and installation for businesses and homes in Gregg County."
-ogImage = "img/portfolio/IMG_7979.jpeg"
+ogImage = "img/portfolio/IMG_7675.JPG"
 ctaHeadline = "Let’s plan your Longview, TX container gardens."
 +++
 
