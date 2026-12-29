@@ -52,6 +52,24 @@ disableKinds = ["taxonomy", "term"]
     weight = 14
 
 [[menu.main]]
+    name = "Restaurant Planters"
+    parent = "Services"
+    url    = "/services/restaurant-planters/"
+    weight = 15
+
+[[menu.main]]
+    name = "Holiday Planters"
+    parent = "Services"
+    url    = "/services/holiday-planters/"
+    weight = 16
+
+[[menu.main]]
+    name = "Medical Office Planters"
+    parent = "Services"
+    url    = "/services/medical-office-planters/"
+    weight = 17
+
+[[menu.main]]
     name = "Gallery"
     url  = "/gallery/"
     weight = 20
@@ -81,7 +99,7 @@ disableKinds = ["taxonomy", "term"]
     url  = "/services/residential/"
     weight = 2
 [[menu.footerServices]]
-    name = "Seasonal Planter Rotations"
+    name = "Seasonal Color & Rotations"
     url  = "/services/seasonal-rotations/"
     weight = 3
 [[menu.footerServices]]
@@ -89,9 +107,21 @@ disableKinds = ["taxonomy", "term"]
     url  = "/services/planter-design/"
     weight = 4
 [[menu.footerServices]]
+    name = "Restaurant Outdoor Planters"
+    url  = "/services/restaurant-planters/"
+    weight = 5
+[[menu.footerServices]]
+    name = "Holiday & Christmas Planters"
+    url  = "/services/holiday-planters/"
+    weight = 6
+[[menu.footerServices]]
+    name = "Medical Office Planters"
+    url  = "/services/medical-office-planters/"
+    weight = 7
+[[menu.footerServices]]
     name = "All Services"
     url  = "/services/"
-    weight = 5
+    weight = 8
 
 [[menu.footerCompany]]
     name = "About"

@@ -29,6 +29,9 @@ For Longview homeowners, we design and install residential container gardens —
 ### What we do in Longview
 
 - [Commercial planter services](../../services/commercial/) — business entrance planters, office planters, courtyard programs
+- [Restaurant outdoor planter service](../../services/restaurant-planters/) — restaurant patio planters and commercial entryway planters with monthly care
+- [Medical, dental & healthcare office planter services](../../services/medical-office-planters/) — entrance planters and office plant service for clinics and practices
 - [Residential container gardens](../../services/residential/) — porch planters, patio pots, custom outdoor planters
-- [Seasonal planter rotations](../../services/seasonal-rotations/) — spring, summer, fall, and holiday installs
+- [Seasonal color & planter rotations](../../services/seasonal-rotations/) — spring, summer, fall, and holiday seasonal color
+- [Holiday & Christmas planters](../../services/holiday-planters/) — winter commercial entryways and residential front porches
 - [Planter design & installation](../../services/planter-design/) — one-time custom container garden design

@@ -11,7 +11,7 @@
       <div>
         <h4>Services</h4>
         <ul>
-          {{ range .Site.Menus.footerServices }}
+          {{ range .Site.Menus.footerservices }}
           <li><a href="{{ .URL | absURL }}">{{ .Name }}</a></li>
           {{ end }}
         </ul>
@@ -20,7 +20,7 @@
       <div>
         <h4>Company</h4>
         <ul>
-          {{ range .Site.Menus.footerCompany }}
+          {{ range .Site.Menus.footercompany }}
           <li><a href="{{ .URL | absURL }}">{{ .Name }}</a></li>
           {{ end }}
         </ul>
